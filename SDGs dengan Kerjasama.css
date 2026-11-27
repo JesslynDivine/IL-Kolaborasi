@@ -1,0 +1,294 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    min-height: 100vh;
+    color: #16324f;
+    background: url("Aero Background.jpg") center / cover no-repeat fixed;
+    background-color: #7cc4f5;
+    padding-bottom: 64px;
+}
+
+/* BANNER ATAS */
+.banner-atas {
+    width: 100%;
+    text-align: center;
+    background: transparent;
+    padding-top: 8px;
+}
+
+.banner-link {
+    display: inline-block;
+    max-width: 100%;
+}
+
+.banner-atas img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 18px;
+    box-shadow: 0 10px 24px rgba(15, 52, 96, 0.22);
+}
+
+/* MENU NAVIGASI KAPSUL AERO SEMI-TRANSPARAN */
+.menu-bar {
+    position: sticky;
+    top: 8px;
+    z-index: 100;
+    background: transparent;
+    padding: 0 16px;
+}
+
+.menu-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    max-width: 1060px;
+    margin: 0 auto;
+    padding: 10px 18px;
+    border-radius: 18px;
+    background: linear-gradient(
+        90deg,
+        rgba(167, 218, 178, 0.62) 0%,
+        rgba(225, 245, 254, 0.56) 50%,
+        rgba(179, 224, 252, 0.65) 100%
+    );
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 2px solid rgba(255, 255, 255, 0.88);
+    box-shadow:
+        0 8px 22px rgba(15, 52, 96, 0.16),
+        inset 0 2px 6px rgba(255, 255, 255, 0.65);
+}
+
+.menu-item {
+    position: relative;
+    background: transparent;
+}
+
+.menu-item > a {
+    display: flex;
+    align-items: center;
+    padding: 2px 6px 10px;
+    margin-bottom: -8px;
+    border-radius: 12px;
+    background: transparent;
+    transition: transform 0.18s ease;
+}
+
+.menu-item > a:hover {
+    transform: translateY(-2px);
+}
+
+.menu-item img {
+    height: 36px;
+    width: auto;
+    display: block;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(15, 52, 96, 0.2);
+}
+
+/* SUB-MENU */
+.has-sub:hover .sub-menu,
+.has-sub:focus-within .sub-menu {
+    display: block;
+}
+
+.sub-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% - 2px);
+    left: 0;
+    min-width: 245px;
+    list-style: none;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    padding: 8px 6px 6px;
+    box-shadow: 0 12px 26px rgba(13, 71, 120, 0.24);
+    z-index: 200;
+}
+
+.sub-menu li a {
+    display: block;
+    padding: 8px 12px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #0c4a6e;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.sub-menu li a:hover {
+    background: linear-gradient(90deg, rgba(186, 230, 253, 0.7), rgba(251, 207, 232, 0.7));
+    color: #be185d;
+}
+
+/* KONTEN UTAMA */
+.halaman-utama {
+    max-width: 1140px;
+    margin: 22px auto 0;
+    padding: 0 16px;
+    position: relative;
+    z-index: 10;
+}
+
+.sdgs-sub-section {
+    background: linear-gradient(
+        165deg,
+        rgba(255, 255, 255, 0.84) 0%,
+        rgba(224, 247, 255, 0.76) 52%,
+        rgba(214, 248, 226, 0.78) 100%
+    );
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 26px;
+    border: 2.5px solid rgba(255, 255, 255, 0.94);
+    box-shadow:
+        0 18px 38px rgba(13, 71, 120, 0.24),
+        inset 0 2px 10px rgba(255, 255, 255, 0.9);
+    overflow: hidden;
+}
+
+.window-body {
+    padding: 20px;
+}
+
+/* 2 KOLOM: TEKS DI KIRI, 3 FOTO DI KANAN */
+.kerjasama-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.45fr) minmax(290px, 1fr);
+    gap: 20px;
+    align-items: start;
+}
+
+.kerjasama-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.kerjasama-card {
+    border-radius: 20px;
+    padding: 16px 18px;
+    border: 2.5px solid #ffffff;
+    box-shadow: 0 10px 22px rgba(15, 52, 96, 0.14);
+}
+
+.kerjasama-card.blue-accent {
+    background: linear-gradient(145deg, #e0f2fe 0%, #f0f9ff 100%);
+    box-shadow: 0 10px 22px rgba(15, 52, 96, 0.14), 0 0 0 1.5px #7dd3fc;
+}
+
+.kerjasama-card.pink-accent {
+    background: linear-gradient(145deg, #fce7f3 0%, #fdf2f8 100%);
+    box-shadow: 0 10px 22px rgba(15, 52, 96, 0.14), 0 0 0 1.5px #f9a8d4;
+}
+
+.kerjasama-card.green-accent {
+    background: linear-gradient(145deg, #dcfce7 0%, #f0fdf4 100%);
+    box-shadow: 0 10px 22px rgba(15, 52, 96, 0.14), 0 0 0 1.5px #86efac;
+}
+
+.blok-label {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 0.82rem;
+    margin-bottom: 10px;
+    background: rgba(255, 255, 255, 0.85);
+}
+
+.blok-label.blue { color: #0369a1; }
+.blok-label.pink { color: #be185d; }
+.blok-label.green { color: #047857; }
+
+.kerjasama-card p {
+    font-size: 0.95rem;
+    line-height: 1.66;
+    color: #1e293b;
+}
+
+.kerjasama-card p + p {
+    margin-top: 10px;
+}
+
+/* KOLOM KANAN: 3 FRAME GAMBAR */
+.kerjasama-foto-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.foto-blok-item {
+    background: rgba(255, 255, 255, 0.88);
+    border: 2px solid #ffffff;
+    border-radius: 20px;
+    padding: 12px;
+    box-shadow: 0 10px 20px rgba(15, 52, 96, 0.14);
+}
+
+.foto-frame-aero {
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.95);
+}
+
+.foto-kerjasama {
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+    display: block;
+}
+
+.foto-caption-box {
+    border-radius: 12px;
+    padding: 10px 12px;
+}
+
+.blue-caption { background: #e0f2fe; }
+.pink-caption { background: #fce7f3; }
+.green-caption { background: #dcfce7; }
+
+.caption-label {
+    display: inline-block;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 0.85rem;
+    margin-bottom: 4px;
+}
+
+.caption-label.blue { color: #0369a1; }
+.caption-label.pink { color: #be185d; }
+.caption-label.green { color: #047857; }
+
+.caption-desc {
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: #1e293b;
+}
+
+@media (max-width: 860px) {
+    .kerjasama-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .window-body {
+        padding: 14px;
+    }
+
+    .menu-item img {
+        height: 30px;
+    }
+}

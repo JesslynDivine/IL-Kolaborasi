@@ -1,0 +1,339 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    min-height: 100vh;
+    color: #1e293b;
+    background: url("Aero Background.jpg") center / cover no-repeat fixed;
+    background-color: #7cc4f5;
+    padding-bottom: 64px;
+}
+
+/* BANNER ATAS */
+.banner-atas {
+    width: 100%;
+    text-align: center;
+    background: transparent;
+    padding-top: 8px;
+}
+
+.banner-link {
+    display: inline-block;
+    max-width: 100%;
+}
+
+.banner-atas img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 18px;
+    box-shadow: 0 10px 24px rgba(15, 52, 96, 0.22);
+}
+
+/* MENU NAVIGASI KAPSUL AERO SEMI-TRANSPARAN */
+.menu-bar {
+    position: sticky;
+    top: 8px;
+    z-index: 100;
+    background: transparent;
+    padding: 0 16px;
+}
+
+.menu-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    max-width: 1060px;
+    margin: 0 auto;
+    padding: 10px 18px;
+    border-radius: 18px;
+    background: linear-gradient(
+        90deg,
+        rgba(167, 218, 178, 0.62) 0%,
+        rgba(225, 245, 254, 0.56) 50%,
+        rgba(179, 224, 252, 0.65) 100%
+    );
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 2px solid rgba(255, 255, 255, 0.88);
+    box-shadow:
+        0 8px 22px rgba(15, 52, 96, 0.16),
+        inset 0 2px 6px rgba(255, 255, 255, 0.65);
+}
+
+.menu-item {
+    position: relative;
+    background: transparent;
+}
+
+.menu-item > a {
+    display: flex;
+    align-items: center;
+    padding: 2px 6px 10px;
+    margin-bottom: -8px;
+    border-radius: 12px;
+    background: transparent;
+    transition: transform 0.18s ease;
+}
+
+.menu-item > a:hover {
+    transform: translateY(-2px);
+}
+
+.menu-item img {
+    height: 36px;
+    width: auto;
+    display: block;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(15, 52, 96, 0.2);
+}
+
+/* SUB-MENU */
+.has-sub:hover .sub-menu,
+.has-sub:focus-within .sub-menu {
+    display: block;
+}
+
+.sub-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% - 2px);
+    left: 0;
+    min-width: 245px;
+    list-style: none;
+    background: rgba(255, 255, 255, 0.96);
+    border: 2.5px solid #f472b6;
+    border-radius: 16px;
+    padding: 8px 6px 6px;
+    box-shadow: 0 12px 24px rgba(15, 52, 96, 0.2);
+    z-index: 200;
+}
+
+.sub-menu li a {
+    display: block;
+    padding: 8px 12px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #5b21b6;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.sub-menu li a:hover {
+    background: #fdf2f8;
+    color: #db2777;
+}
+
+/* KONTEN UTAMA */
+.halaman-utama {
+    display: block;
+    width: 100%;
+    max-width: 1060px;
+    margin: 22px auto 0;
+    padding: 0 16px;
+    position: relative;
+    z-index: 10;
+}
+
+.pancasila-board {
+    display: block;
+    width: 100%;
+    background: transparent;
+    padding: 6px 4px 16px;
+}
+
+.cute-board-top {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.cute-tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.sticker-pill {
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 0.82rem;
+    letter-spacing: 0.4px;
+    border: 2px solid #ffffff;
+    box-shadow: 0 4px 10px rgba(15, 52, 96, 0.16);
+}
+
+.pill-sky {
+    background: #bae6fd;
+    color: #0369a1;
+    transform: rotate(-1.5deg);
+}
+
+.pill-peach {
+    background: #fbcfe8;
+    color: #be185d;
+    transform: rotate(1.5deg);
+}
+
+.pill-mint {
+    background: #bbf7d0;
+    color: #15803d;
+    transform: rotate(-1deg);
+}
+
+.cute-main-title {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 2rem;
+    color: #1e3a8a;
+    text-shadow:
+        -2px -2px 0 #ffffff,
+         2px -2px 0 #ffffff,
+        -2px  2px 0 #ffffff,
+         2px  2px 0 #ffffff,
+         0 4px 10px rgba(15, 52, 96, 0.2);
+    margin-bottom: 6px;
+}
+
+.cute-subtitle {
+    font-size: 0.96rem;
+    color: #1e293b;
+    font-weight: 800;
+    text-shadow:
+        -1px -1px 0 rgba(255, 255, 255, 0.95),
+         1px -1px 0 rgba(255, 255, 255, 0.95),
+        -1px  1px 0 rgba(255, 255, 255, 0.95),
+         1px  1px 0 rgba(255, 255, 255, 0.95);
+}
+
+/* GRID KOTAK-KOTAK SILA */
+.sila-bento-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.cute-box {
+    display: block;
+    border-radius: 22px;
+    padding: 16px 18px 18px;
+    border: 3px solid #ffffff;
+    box-shadow: 0 12px 24px rgba(15, 52, 96, 0.18);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cute-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 28px rgba(15, 52, 96, 0.24);
+}
+
+.sila-wide {
+    grid-column: 1 / -1;
+}
+
+.box-mini-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 6px 10px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.78);
+}
+
+.mini-badge {
+    font-family: 'Silkscreen', monospace;
+    font-size: 0.74rem;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.mini-dots {
+    font-size: 0.78rem;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+.sila-heading {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+    line-height: 1.3;
+}
+
+.sila-text {
+    font-size: 0.95rem;
+    line-height: 1.68;
+    color: #1e293b;
+}
+
+/* WARNA PASTEL TIAP KOTAK SILA */
+.box-sila-1 {
+    background: linear-gradient(145deg, #e0f2fe 0%, #f0f9ff 100%);
+    box-shadow: 0 12px 24px rgba(15, 52, 96, 0.18), 0 0 0 2px #7dd3fc;
+}
+.box-sila-1 .mini-badge,
+.box-sila-1 .sila-heading,
+.box-sila-1 .mini-dots { color: #0369a1; }
+
+.box-sila-2 {
+    background: linear-gradient(145deg, #fce7f3 0%, #fdf2f8 100%);
+    box-shadow: 0 12px 24px rgba(15, 52, 96, 0.18), 0 0 0 2px #f9a8d4;
+}
+.box-sila-2 .mini-badge,
+.box-sila-2 .sila-heading,
+.box-sila-2 .mini-dots { color: #be185d; }
+
+.box-sila-3 {
+    background: linear-gradient(145deg, #fef3c7 0%, #fffbeb 100%);
+    box-shadow: 0 12px 24px rgba(15, 52, 96, 0.18), 0 0 0 2px #fcd34d;
+}
+.box-sila-3 .mini-badge,
+.box-sila-3 .sila-heading,
+.box-sila-3 .mini-dots { color: #b45309; }
+
+.box-sila-4 {
+    background: linear-gradient(145deg, #ede9fe 0%, #f5f3ff 100%);
+    box-shadow: 0 12px 24px rgba(15, 52, 96, 0.18), 0 0 0 2px #c4b5fd;
+}
+.box-sila-4 .mini-badge,
+.box-sila-4 .sila-heading,
+.box-sila-4 .mini-dots { color: #6d28d9; }
+
+.box-sila-5 {
+    background: linear-gradient(145deg, #dcfce7 0%, #f0fdf4 100%);
+    box-shadow: 0 12px 24px rgba(15, 52, 96, 0.18), 0 0 0 2px #86efac;
+}
+.box-sila-5 .mini-badge,
+.box-sila-5 .sila-heading,
+.box-sila-5 .mini-dots { color: #047857; }
+
+@media (max-width: 780px) {
+    .sila-bento-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sila-wide {
+        grid-column: auto;
+    }
+
+    .cute-main-title {
+        font-size: 1.55rem;
+    }
+
+    .menu-item img {
+        height: 30px;
+    }
+}

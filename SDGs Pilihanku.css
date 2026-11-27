@@ -1,0 +1,451 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: #b3e5fc;
+    background-image:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, rgba(129, 212, 250, 0.2) 55%, rgba(165, 214, 167, 0.22) 100%),
+        url('Aero Background.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #1b2432;
+    line-height: 1.65;
+    overflow-x: hidden;
+}
+
+/* =========================================
+   BANNER ATAS
+   ========================================= */
+.banner-atas {
+    width: 100%;
+    padding: 20px 18px 10px;
+}
+
+.banner-link {
+    display: block;
+    width: 100%;
+    max-width: 1220px;
+    margin: 0 auto;
+}
+
+.banner-atas img {
+    width: 100%;
+    height: auto;
+    max-height: 430px;
+    object-fit: cover;
+    display: block;
+    border-radius: 16px;
+    border: 3.5px solid #ffffff;
+    box-shadow: 0 10px 24px rgba(0, 45, 85, 0.25);
+}
+
+/* =========================================
+   MENU NAVIGASI (AERO SEMI-TRANSPARAN)
+   ========================================= */
+.menu-bar {
+    width: 100%;
+    max-width: 1220px;
+    margin: 10px auto 0;
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.78) 0%,
+        rgba(179, 229, 252, 0.65) 55%,
+        rgba(129, 212, 250, 0.6) 100%
+    );
+    border: 2px solid rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    padding: 10px 16px;
+    box-shadow: 0 6px 18px rgba(0, 50, 90, 0.16);
+    position: sticky;
+    top: 8px;
+    z-index: 1000;
+}
+
+.menu-list {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.menu-item {
+    position: relative;
+}
+
+.menu-item > a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    padding: 4px 8px;
+    border-radius: 12px;
+    gap: 3px;
+}
+
+.menu-item > a img {
+    height: 48px;
+    width: auto;
+    display: block;
+    border-radius: 8px;
+    border: 2px solid #ffffff;
+    box-shadow: 0 3px 6px rgba(0, 35, 70, 0.25);
+    transition: transform 0.15s ease;
+}
+
+.menu-item.menu-home > a img {
+    height: 54px;
+}
+
+.label-menu-mini {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    color: #01579b;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 1px 8px;
+    border-radius: 999px;
+    border: 1.5px solid #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 40, 75, 0.15);
+}
+
+.menu-item > a:hover {
+    background: rgba(255, 255, 255, 0.65);
+}
+
+.menu-item > a:hover img {
+    transform: translateY(-2px) scale(1.03);
+}
+
+.sub-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    list-style: none;
+    padding: 8px;
+    margin-top: 4px;
+    background: rgba(255, 255, 255, 0.97);
+    border: 2px solid #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 45, 85, 0.22);
+    z-index: 1001;
+    min-width: 195px;
+}
+
+.has-sub:hover .sub-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.sub-menu li a {
+    display: block;
+    text-decoration: none;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: #0277bd;
+    padding: 5px 10px;
+    border-radius: 8px;
+}
+
+.sub-menu li a:hover {
+    background: #e1f5fe;
+    color: #01579b;
+}
+
+/* =========================================
+   KONTEN HALAMAN & JENDELA WARNA-WARNI 2000s
+   ========================================= */
+.sdgs-page {
+    max-width: 1140px;
+    margin: 30px auto 72px;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.retro-window {
+    position: relative;
+    border-radius: 12px;
+    border: 3px solid #ffffff;
+    box-shadow: 0 12px 26px rgba(0, 35, 70, 0.22);
+    overflow: visible;
+    scroll-margin-top: 105px;
+}
+
+.win-biru {
+    background: linear-gradient(180deg, rgba(225, 245, 254, 0.97) 0%, rgba(179, 229, 252, 0.95) 100%);
+    outline: 2.5px solid #0288d1;
+}
+
+.win-hijau {
+    background: linear-gradient(180deg, rgba(241, 248, 233, 0.97) 0%, rgba(200, 230, 201, 0.95) 100%);
+    outline: 2.5px solid #43a047;
+}
+
+.win-kuning {
+    background: linear-gradient(180deg, rgba(255, 253, 231, 0.97) 0%, rgba(255, 245, 157, 0.95) 100%);
+    outline: 2.5px solid #fbc02d;
+}
+
+.win-ungu {
+    background: linear-gradient(180deg, rgba(243, 229, 245, 0.97) 0%, rgba(225, 190, 231, 0.95) 100%);
+    outline: 2.5px solid #8e24aa;
+}
+
+.win-pink {
+    background: linear-gradient(180deg, rgba(252, 228, 236, 0.97) 0%, rgba(248, 187, 208, 0.95) 100%);
+    outline: 2.5px solid #d81b60;
+}
+
+.win-header {
+    border-radius: 9px 9px 0 0;
+    padding: 7px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #ffffff;
+}
+
+.win-biru .win-header { background: linear-gradient(90deg, #0277bd 0%, #29b6f6 100%); }
+.win-hijau .win-header { background: linear-gradient(90deg, #2e7d32 0%, #66bb6a 100%); }
+.win-kuning .win-header { background: linear-gradient(90deg, #ef6c00 0%, #fbc02d 100%); }
+.win-ungu .win-header { background: linear-gradient(90deg, #6a1b9a 0%, #ab47bc 100%); }
+.win-pink .win-header { background: linear-gradient(90deg, #ad1457 0%, #ec407a 100%); }
+
+.win-title {
+    font-family: 'Silkscreen', monospace;
+    font-size: 11px;
+    color: #ffffff;
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.45);
+}
+
+.win-btns {
+    display: flex;
+    gap: 4px;
+}
+
+.win-btns span {
+    width: 19px;
+    height: 18px;
+    background: #eceff1;
+    color: #1b2432;
+    border: 1.5px solid #ffffff;
+    box-shadow: inset -1px -1px 0 #546e7a;
+    font-family: 'Silkscreen', monospace;
+    font-size: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.win-btns .win-x {
+    background: #ff8a80;
+    color: #ffffff;
+}
+
+.win-sticker-tab {
+    position: absolute;
+    top: -13px;
+    right: 18px;
+    font-family: 'Silkscreen', monospace;
+    font-size: 10px;
+    padding: 3px 10px;
+    border-radius: 6px;
+    border: 2px solid #ffffff;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.win-sticker-tab.kuning { background: #fff176; color: #4e342e; }
+.win-sticker-tab.pink { background: #f48fb1; color: #ffffff; }
+.win-sticker-tab.biru { background: #4fc3f7; color: #ffffff; }
+.win-sticker-tab.hijau { background: #81c784; color: #ffffff; }
+
+.win-body {
+    padding: 24px 28px;
+}
+
+.hero-flex {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.goal-badge-box {
+    min-width: 120px;
+    height: 120px;
+    border-radius: 16px;
+    background-color: #DDA63A;
+    border: 3.5px solid #ffffff;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+    color: #ffffff;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.goal-num-big {
+    font-family: 'Lilita One', sans-serif;
+    font-size: 46px;
+    line-height: 1;
+}
+
+.goal-code {
+    font-family: 'Silkscreen', monospace;
+    font-size: 10px;
+}
+
+.judul-stiker {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 31px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 12px;
+    -webkit-text-stroke: 1.1px #ffffff;
+    text-shadow: 2px 3px 0 rgba(0, 0, 0, 0.16);
+}
+
+.judul-stiker.biru { color: #0277bd; }
+.judul-stiker.hijau { color: #2e7d32; }
+.judul-stiker.kuning { color: #ef6c00; }
+.judul-stiker.ungu { color: #7b1fa2; }
+.judul-stiker.pink { color: #c2185b; }
+
+.teks-lead {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 18px;
+    color: #01579b;
+    background: rgba(255, 255, 255, 0.78);
+    border-left: 5px solid #DDA63A;
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.teks-isi {
+    font-size: 15.5px;
+    font-weight: 600;
+    color: #1f2933;
+    margin-bottom: 16px;
+}
+
+.grid-dua-kolom {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 8px;
+}
+
+.mini-box {
+    border: 2px solid #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+.mini-box.kuning { background: #fffde7; outline: 2px solid #fbc02d; }
+.mini-box.biru { background: #e1f5fe; outline: 2px solid #29b6f6; }
+.mini-box.hijau { background: #f1f8e9; outline: 2px solid #66bb6a; }
+.mini-box.ungu { background: #f3e5f5; outline: 2px solid #ba68c8; }
+.mini-box.pink { background: #fce4ec; outline: 2px solid #f06292; }
+
+.mini-bar {
+    background: linear-gradient(90deg, #455a64 0%, #78909c 100%);
+    color: #ffffff;
+    font-family: 'Silkscreen', monospace;
+    font-size: 10px;
+    padding: 5px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mini-content {
+    padding: 14px 16px;
+}
+
+.mini-content h3 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 18.5px;
+    color: #01579b;
+    margin-bottom: 6px;
+}
+
+.mini-content p {
+    font-size: 14.5px;
+    font-weight: 600;
+    color: #263238;
+    line-height: 1.55;
+}
+
+.sdg-link-list {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.sdg-link-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    padding: 14px 18px;
+    border: 2px solid #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.sdg-link-card.border-merah { border-left: 6px solid #E5243B; }
+.sdg-link-card.border-hijau { border-left: 6px solid #4C9F38; }
+.sdg-link-card.border-oranye { border-left: 6px solid #FF3A21; }
+.sdg-link-card.border-emas { border-left: 6px solid #BF8B2E; }
+.sdg-link-card.border-toska { border-left: 6px solid #3F7E44; }
+
+.sdg-pill {
+    display: inline-block;
+    font-family: 'Silkscreen', monospace;
+    font-size: 10.5px;
+    color: #ffffff;
+    padding: 3px 10px;
+    border-radius: 6px;
+    margin-bottom: 7px;
+}
+
+.sdg-pill.merah { background: #E5243B; }
+.sdg-pill.hijau { background: #4C9F38; }
+.sdg-pill.oranye { background: #FF3A21; }
+.sdg-pill.emas { background: #BF8B2E; }
+.sdg-pill.toska { background: #3F7E44; }
+
+.sdg-link-card p {
+    font-size: 14.5px;
+    font-weight: 600;
+    color: #263238;
+}
+
+@media (max-width: 820px) {
+    .hero-flex,
+    .grid-dua-kolom {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+    }
+    .win-body {
+        padding: 20px 18px;
+    }
+    .judul-stiker {
+        font-size: 25px;
+    }
+}
